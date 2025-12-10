@@ -1,0 +1,5 @@
+R300/ugv_sdk
+/home/amov/r300_model_ws/Move/devel/.private/ugv_sdk/cmake.lock /home/amov/r300_model_ws/Move/devel/./cmake.lock
+/home/amov/r300_model_ws/Move/devel/.private/ugv_sdk/share/ugv_sdk/cmake/ugv_sdkConfig.cmake /home/amov/r300_model_ws/Move/devel/share/ugv_sdk/cmake/ugv_sdkConfig.cmake
+/home/amov/r300_model_ws/Move/devel/.private/ugv_sdk/share/ugv_sdk/cmake/ugv_sdkConfig-version.cmake /home/amov/r300_model_ws/Move/devel/share/ugv_sdk/cmake/ugv_sdkConfig-version.cmake
+/home/amov/r300_model_ws/Move/devel/.private/ugv_sdk/lib/pkgconfig/ugv_sdk.pc /home/amov/r300_model_ws/Move/devel/lib/pkgconfig/ugv_sdk.pc

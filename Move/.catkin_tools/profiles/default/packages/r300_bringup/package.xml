@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>r300_bringup</name>
+  <version>0.0.0</version>
+  <description>The r300_bringup package</description>
+
+  <maintainer email="amov@todo.todo">amov</maintainer>
+  <license>TODO</license>
+
+  <!-- 编译工具依赖（原有） -->
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <!-- 原有依赖 -->
+  <build_depend>roscpp</build_depend>
+  <build_depend>rospy</build_depend>
+  <build_export_depend>roscpp</build_export_depend>
+  <build_export_depend>rospy</build_export_depend>
+  <exec_depend>roscpp</exec_depend>
+  <exec_depend>rospy</exec_depend>
+
+  <!-- 新增：geometry_msgs 依赖（解决编译报错） -->
+  <depend>geometry_msgs</depend>
+  <!-- 新增：ugv_sdk 依赖（链接底盘SDK） -->
+  <depend>ugv_sdk</depend>
+
+  <export>
+  </export>
+</package>
+

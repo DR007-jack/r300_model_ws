@@ -1,0 +1,2 @@
+unilidar_sdk2-main/unitree_lidar_ros/src/unitree_lidar_ros
+-DCATKIN_DEVEL_PREFIX=/home/amov/r300_model_ws/Lidar_SDK/devel -DCMAKE_INSTALL_PREFIX=/home/amov/r300_model_ws/Lidar_SDK/install -G Unix Makefiles

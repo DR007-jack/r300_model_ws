@@ -1,0 +1,13 @@
+# 底盘通信端口（CAN总线端口，已确认是can0）
+port_name: can0
+# 是否为Scout Mini车型（R300不是，设为false）
+is_scout_mini: false
+# 是否发布里程计话题（必须设为true才能输出/odom_scout）
+odom_pub: true
+# 里程计话题名称
+odom_topic_name: odom_scout
+# 坐标系名称
+base_frame: base_link
+odom_frame: odom
+# 是否为仿真机器人（实际硬件设为false）
+simulated_robot: false
